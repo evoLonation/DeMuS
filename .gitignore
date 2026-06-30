@@ -1,0 +1,35 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+._*
+
+# Local data, caches, and outputs (user-provided / generated)
+data_cache/
+results/
+results_analysis/
+detection_evaluation/
+summary_views/
+images/
+tmp/
+
+# DINOv3 assets are obtained separately (see README)
+dinov3/
+dinov3_weights/
+
+# Datasets
+datasets/
+*.h5

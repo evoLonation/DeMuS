@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "DeMuS: Learning Decoupled Matching and Scoring for Batch Zero-Shot Industrial Anomaly Detection"
+message: "If you use this software or its released weights, please cite the paper below."
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Zhengyang
+  - family-names: Sun
+    given-names: Hailong
+  - family-names: Qi
+    given-names: Binhang
+  - family-names: Yu
+    given-names: Hongrui
+  - family-names: Wang
+    given-names: Zhongchi
+  - family-names: Xu
+    given-names: Hang
+repository-code: "https://github.com/evoLonation/DeMuS"
+license: Apache-2.0
+preferred-citation:
+  type: conference-paper
+  title: "DeMuS: Learning Decoupled Matching and Scoring for Batch Zero-Shot Industrial Anomaly Detection"
+  authors:
+    - family-names: Zhao
+      given-names: Zhengyang
+    - family-names: Sun
+      given-names: Hailong
+    - family-names: Qi
+      given-names: Binhang
+    - family-names: Yu
+      given-names: Hongrui
+    - family-names: Wang
+      given-names: Zhongchi
+    - family-names: Xu
+      given-names: Hang
